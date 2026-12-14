@@ -11,4 +11,4 @@ Based in Caxias do Sul, Brazil, open to remote work.
 
 Most of my professional work is under NDA. The source of my site and CV lives in [portfolio](https://github.com/maffaciolli/portfolio).
 
-**Contact:** matheus@maffaciolli.dev · [LinkedIn](https://www.linkedin.com/in/matheusluisoliveira)
+**Contact:** matheus@maffaciolli.dev · [LinkedIn](https://www.linkedin.com/in/matheusluisoliveira) · [maffaciolli.dev](https://maffaciolli.dev)
